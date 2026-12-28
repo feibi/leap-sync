@@ -1,0 +1,8 @@
+build/
+*.app
+*.dmg
+*.exe
+*.db
+*.db-shm
+*.db-wal
+.DS_Store

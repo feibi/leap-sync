@@ -1,0 +1,10 @@
+{
+  "name": "Leap Sync",
+  "identifier": "com.lokio.leapsync",
+  "version": "0.1.0",
+  "icon": "resources/icon.png",
+  "out": "build",
+  "macos": {
+    "icon": "resources/leap-sync.icns"
+  }
+}
